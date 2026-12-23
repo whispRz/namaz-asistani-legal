@@ -25,7 +25,7 @@
     <div class="container">
       <article>
         <h1>Gizlilik Politikası</h1>
-        <p class="last-updated">Son güncelleme · 20 Nisan 2026</p>
+        <p class="last-updated">Son güncelleme · 23 Aralık 2026</p>
 
         <p>
           Namaz Asistanı, kullanıcı mahremiyetini en üstte tutar. Bu politika,
@@ -47,8 +47,16 @@
         </p>
         <ul>
           <li>
-            Konum bilgisi: Namaz vakitleri ve kıble hesaplaması için cihaz
-            konumunuz kullanılır. Yalnızca cihazda işlenir, sunucuya iletilmez.
+            Konum bilgisi: Uygulama, namaz vakitleri ve kıble
+            hesaplaması için cihazınızın konumunu kullanır; bu
+            hesaplama cihazda yapılır. Uygulama, şehir adını
+            göstermek ve bulunduğunuz ülkeye uygun hesaplama
+            yöntemini seçmek amacıyla konum koordinatlarını
+            Android'in adres bulma (geocoding) hizmetine iletir.
+            Bu hizmet cihazdaki sağlayıcı tarafından sunulur;
+            sağlayıcı genellikle Google'dır ve hizmet ağ
+            bağlantısı kullanabilir. Konumunuzu kendi
+            sunucularımıza göndermeyiz.
           </li>
           <li>
             Tercih ayarları (mezhep, cinsiyet, okuma tercihi, bildirim ayarları)
@@ -60,7 +68,8 @@
           </li>
           <li>
             Anonim kullanım verisi: PostHog (EU Cloud) üzerinden yalnızca
-            sınırlı olaylar (namaz başlatma/tamamlama/bırakma gibi) takip edilir;
+            sınırlı olaylar (uygulama açılışı, satın alma ekranının
+            açılması ve satın alma gibi) takip edilir;
             otomatik tıklama kaydı, ekran kaydı ve ısı haritası kapalıdır.
           </li>
           <li>
@@ -71,32 +80,47 @@
 
         <h2>Verilerin Kullanımı</h2>
         <p>
-          Toplanan veriler yalnızca şu amaçlarla kullanılır: namaz vakitlerinin
-          doğru hesaplanması, kıble yönünün gösterilmesi, bildirim gönderimi ve
-          uygulama performansının iyileştirilmesi.
+          Toplanan veriler şu amaçlarla kullanılır:
+          namaz vakitlerinin doğru hesaplanması, kıble yönünün ve şehir adının gösterilmesi,
+          bildirim gönderilmesi, uygulama performansının iyileştirilmesi, reklamsız sürümün etkinleştirilmesi, satın alımın geri yüklenmesi ve ücretsiz sürümde reklam gösterilmesi.
         </p>
 
         <h2>Üçüncü Taraf Hizmetler</h2>
         <p>
-          Uygulama şu servisleri kullanır: Sentry (çökme takibi, EU/Frankfurt),
-          PostHog (kullanım analizi, EU), ücretsiz sürümde reklam için Google
-          AdMob, premium abonelik altyapısı için RevenueCat. Bu hizmetlerin kendi
-          gizlilik politikaları geçerlidir.
+          Uygulama şu servisleri kullanır: Sentry (çökme takibi,
+          EU/Frankfurt), PostHog (kullanım analizi, EU), ücretsiz
+          sürümde reklam için Google AdMob, reklamsız sürümün tek
+          seferlik satın alma altyapısı için RevenueCat. Bu
+          hizmetlerin kendi gizlilik politikaları geçerlidir. Sure
+          sesleri için uygulama, sure sesini çaldığınızda
+          api.quran.com ve download.quranicaudio.com adreslerine
+          bağlanır. Dua sesleri için uygulama, sesli dua içeren bir
+          dua kategorisini açtığınızda veya sesi çaldığınızda
+          everyayah.com adresine bağlanır. Bu ses servisleri bağlantı sırasında IP adresinizi ve istenen sure veya ayet bilgisini alır.
+          Uygulama, güncelleme olup olmadığını denetlemek için her açılışta Expo'nun u.expo.dev
+          adresine bağlanır; Expo bu sırada IP adresinizi ve uygulama kurulumuna ait, rastgele oluşturulmuş bir kimliği alır.
         </p>
 
         <h2>Reklamlar ve Reklam Kimliği</h2>
         <p>
-          Ücretsiz sürümde Google AdMob aracılığıyla tek bir banner reklam
-          gösterilir. AdMob, Android'in Reklam Kimliğini (Advertising ID)
-          kullanır. Biz bu kimliğin yalnızca kişiselleştirilmemiş reklam
-          (non-personalized ads) modunda iletilmesini tercih ederiz; bu modda
-          Reklam Kimliği profil çıkarma veya kişiselleştirilmiş reklam hedefleme
-          için kullanılmaz, yalnızca sıklık sınırlaması, reklam dolandırıcılığı
-          tespiti ve teknik raporlama için işlenir. Reklam Kimliğini istediğiniz
-          zaman cihazınızın "Ayarlar → Gizlilik → Reklamlar" bölümünden
-          sıfırlayabilir veya tamamen silebilirsiniz. Reklamsız sürüme
-          geçtiğinizde AdMob SDK'sı artık devreye girmez ve herhangi bir reklam
-          verisi işlenmez.
+          Ücretsiz sürümde Google AdMob aracılığıyla reklam
+          gösterilir ve ana ekranda iki reklam alanı bulunur.
+          Ayarlar ve satın alma ekranlarında isteğe bağlı bir ödüllü
+          video reklam bağlantısı yer alır; video yalnızca
+          bağlantıya dokunduğunuzda açılır. AdMob, Android'in Reklam
+          Kimliğini (Advertising ID) kullanır. Tüm reklam istekleri
+          kişiselleştirilmemiş reklam (non-personalized ads) modunda
+          gönderilir; bu modda Reklam Kimliği profil çıkarma veya
+          kişiselleştirilmiş reklam hedefleme için kullanılmaz,
+          yalnızca sıklık sınırlaması, reklam dolandırıcılığı
+          tespiti ve teknik raporlama için işlenir. Uygulama, reklam
+          içeriğini genel izleyici kitlesine uygun içerikle
+          sınırlayan AdMob ayarını kullanır. Reklam Kimliğini
+          istediğiniz zaman cihazınızın "Ayarlar → Gizlilik →
+          Reklamlar" bölümünden sıfırlayabilir veya tamamen
+          silebilirsiniz. Reklamsız sürüm satın alındıktan sonra
+          uygulamada reklam gösterilmez. Google'ın reklam onayı denetimi reklamsız sürümde
+          de uygulama açılışında çalışır.
         </p>
 
         <h2>Veri Saklama Süreleri</h2>
@@ -110,13 +134,15 @@
 
         <h2>Veri Silme Talebi</h2>
         <p>
-          Cihazınızdaki tüm kişisel tercihlerinizi "Ayarlar" üzerinden istediğiniz
-          zaman sıfırlayabilir, uygulamayı kaldırarak cihazdaki tüm verilerinizi
-          anlık silebilirsiniz. Anonim telemetri verisinin silinmesini talep
-          etmek için
-          <a href="mailto:kobay.dev@gmail.com">kobay.dev@gmail.com</a>
-          adresine e-posta gönderebilirsiniz; talepleriniz 30 gün içinde
-          yanıtlanır ve uygulanır.
+          Ayarlar ekranında cinsiyet, okuma tercihi ve bildirim
+          ayarları gibi tercihlerinizi tek tek değiştirebilirsiniz;
+          tüm tercihleri birden sıfırlayan bir düğme yoktur.
+          Uygulamayı kaldırarak veya telefonunuzun ayarlarından
+          uygulama verilerini temizleyerek cihazınızdaki tüm
+          uygulama verilerini silebilirsiniz. Anonim telemetri
+          verisinin silinmesini talep etmek için <a href="mailto:kobay.dev@gmail.com">kobay.dev@gmail.com</a>
+          adresine e-posta gönderebilirsiniz; talepleriniz 30 gün
+          içinde yanıtlanır ve uygulanır.
         </p>
 
         <h2>Çocukların Gizliliği</h2>
@@ -127,10 +153,14 @@
 
         <h2>Haklarınız (KVKK / GDPR)</h2>
         <p>
-          KVKK ve ilgili mevzuat kapsamında; verilerinizin işlenip işlenmediğini
-          öğrenme, düzeltilmesini ya da silinmesini talep etme hakkına
-          sahipsiniz. Uygulamadaki tüm kişisel tercihlerinizi "Ayarlar"
-          üzerinden istediğiniz zaman silebilirsiniz.
+          KVKK ve ilgili mevzuat kapsamında; verilerinizin işlenip
+          işlenmediğini öğrenme, düzeltilmesini ya da silinmesini
+          talep etme hakkına sahipsiniz. Ayarlar ekranında cinsiyet,
+          okuma tercihi ve bildirim ayarları gibi tercihlerinizi tek
+          tek değiştirebilir; uygulamayı kaldırarak veya
+          telefonunuzun ayarlarından uygulama verilerini
+          temizleyerek cihazınızdaki tüm uygulama verilerini
+          silebilirsiniz.
         </p>
 
         <h2>Değişiklikler</h2>
